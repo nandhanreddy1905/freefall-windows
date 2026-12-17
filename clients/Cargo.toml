@@ -6,7 +6,7 @@
 # fixed with its checksum in Cargo.lock. Build with `--locked`.
 [workspace]
 resolver = "3"
-members = ["protocol", "core", "windows", "linux", "brain/pycompat", "brain/gate", "brain/lines"]
+members = ["protocol", "core", "windows", "windows-app", "linux", "brain/pycompat", "brain/gate", "brain/lines"]
 
 [workspace.package]
 version = "0.3.0"
